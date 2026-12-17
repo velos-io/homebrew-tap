@@ -4,13 +4,13 @@
 class Dusky < Formula
   desc "Autonomous agent orchestrator in Rust"
   homepage "https://github.com/velos-io/dusky"
-  version "0.2.43"
+  version "0.2.44"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "85feab83652cf280312983bde36e20469abf89bfdae8cd894362048ec4e8d08c"
+      sha256 "6f0ecef585436cade72525208d14261bd749fe3c39f9f01fa78f7a47ea200c33"
     else
       odie "No Dusky binary is published for x86_64-apple-darwin in this release"
     end
