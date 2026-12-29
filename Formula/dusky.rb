@@ -10,20 +10,20 @@ class Dusky < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "bff3c9122ba2b5cb2fbe37eb2a867be99efbb1b6853ecfaff662dce75b86d52a"
+      sha256 "599546604b1d35a18649a2dce9e09109b42aa3bf5a26060273ebe8d89f3c6084"
     else
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "ee9bc9839e457c89998f3b4425cf605098aee898a990b9ab002a3b3dd1295cd6"
+      sha256 "c3f3ae1b6e268dd2b050325b67ab16d619079cb81d5f42ccbf47c7338046012b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6d0d8c06dba4729361b876c5d34e3567b92bb41ce3de2d2e019f5bddee914aae"
+      sha256 "6397035291ab2e3a243b3b7227da71c1d682ed614d3b45939ca611a3e3387cc0"
     else
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8cd07fe6dba258c84ea5b1afd602dc27a12a4d482db44157223ddcf937eab749"
+      sha256 "48bb887ed7c9d64ae47b9d283847ba2f20d77feb68fd5d00c99043dd9a2795f2"
     end
   end
 
