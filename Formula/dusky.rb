@@ -4,26 +4,26 @@
 class Dusky < Formula
   desc "Autonomous agent orchestrator in Rust"
   homepage "https://github.com/velos-io/dusky"
-  version "0.3.6"
+  version "0.3.7"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "1062d83a5c1cc6cf05d42930f2509b643fb2735a211a62b2dce4464ed8414bd6"
+      sha256 "9b9ab48c595839211d45b849beb2307e41c7cce40ee8fe25a55addfc01c77f00"
     else
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "eaf4826051f6abcd6b576c597347d0daa1d55b408bf60ac5005ee114d369594b"
+      sha256 "c4aefae4744eef4492d133808260804e4008790b376196859db54fd805c3fff6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cdcd7d1846c534931312cecdacb36ee3d33ed3868556e505e158ae900637adc2"
+      sha256 "9a1d20acfc64e01453ff6f0e673518bce3dcf5dcd33fcd5968d618381d644e92"
     else
       url "https://github.com/velos-io/dusky/releases/download/v#{version}/dusky-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0caddbe114a34a49814a229a1f4da53332f4de4bee325c4c4086b299473d22f0"
+      sha256 "ef7a8840d1583574f6ddd39b11846884ea63cb5eecdc83b944c6595db55ae042"
     end
   end
 
